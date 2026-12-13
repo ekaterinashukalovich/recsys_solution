@@ -13,7 +13,7 @@
 ## Структура проекта
 
 ```text
-recasts_solution
+recsys_solution
 ├── recsys.py
 ├── run_solution.py
 ├── README.md
